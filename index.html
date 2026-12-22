@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MH 39 | منصة القراء والكتاب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MH 39</h1>
+    <p>حيث تسكن الكلمة الصادقة</p>
+  </header>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#library">المكتبة</a>
+    <a href="#community">المجتمع</a>
+    <a href="#poll">التصويت</a>
+    <a href="#rules">القوانين</a>
+    <a href="#founder">المؤسس</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>مرحباً بك في MH 39</h2>
+      <p>منصة عربية تجمع القراء والكتاب في مكان واحد، بألوان أدبية عنابية وذهبية.</p>
+    </section>
+
+    <section id="library">
+      <h2>المكتبة الأدبية</h2>
+      <div class="book">
+        <h3>رواية: وليمة مع الدب</h3>
+        <p>الفصل الأول: في الماضي البعيد كانت مملكة دب...</p>
+        <button onclick="toggleChapter('ch1')">قراءة الفصل</button>
+        <div id="ch1" class="chapter" style="display:none;">
+          <p>النص الكامل للفصل الأول يظهر هنا...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="community">
+      <h2>المجتمع والنقاش</h2>
+      <textarea id="commentBox" placeholder="اكتب رأيك الأدبي هنا..."></textarea>
+      <button onclick="addComment()">نشر التعليق</button>
+      <div id="commentsList"></div>
+    </section>
+
+    <section id="poll">
+      <h2>استطلاع الرأي</h2>
+      <p>هل أعجبتك الرواية؟</p>
+      <button onclick="vote('نعم')">نعم</button>
+      <button onclick="vote('لا')">لا</button>
+      <p id="pollResult"></p>
+    </section>
+
+    <section id="rules">
+      <h2>قوانين المنصة</h2>
+      <ul>
+        <li>ممنوع الشتم والتنمر.</li>
+        <li>ممنوع المحتوى الجنسي.</li>
+        <li>النقد الأدبي مسموح ومشجع.</li>
+        <li>احترام جميع الأعضاء.</li>
+        <li>حقوق النشر محفوظة للكاتب منذ أول حرف.</li>
+      </ul>
+    </section>
+
+    <section id="founder">
+      <h2>لوحة المؤسس</h2>
+      <p>هذه اللوحة مخصصة للمؤسس فقط: <strong>mohamadhasnaoui54@gmail.com</strong></p>
+      <button onclick="toggleAdmin()">دخول لوحة التحكم</button>
+      <div id="adminPanel" style="display:none;">
+        <p>مرحباً أيها المؤسس! يمكنك هنا التحكم في المحتوى.</p>
+        <button onclick="alert('تم تحديث الإعلان!')">نشر إعلان</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>MH 39 © 2026 - جميع الحقوق محفوظة للكاتب</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
